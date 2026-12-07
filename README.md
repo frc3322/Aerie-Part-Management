@@ -7,6 +7,8 @@
 
 A clean, modern, and efficient part management system designed specifically for FRC teams. Built with a focus on simplicity, visual clarity, and seamless Onshape integration.
 
+Built by [Elliot Scully](https://elliotscully.dev) ([GitHub](https://github.com/ElliotScully)) for [FRC Team 3322](https://github.com/frc3322), which uses it to track parts from CAD to done.
+
 See the demo here! [https://aeriedemo.scytheengineering.com/](https://aeriedemo.scytheengineering.com/)
 
 ## ✨ Key Features
